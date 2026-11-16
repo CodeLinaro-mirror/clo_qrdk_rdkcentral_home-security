@@ -41,6 +41,9 @@ HDK_Context* createMockHDK_Context() {
         free(mockContext);
         return NULL;
     }
+    else {
+    	printf("Temporary file streams created successfully.\n");
+    }
 
     mockContext->fReboot = 1;
     mockContext->mbus = (MBusObj_t*)malloc(sizeof(MBusObj_s));
